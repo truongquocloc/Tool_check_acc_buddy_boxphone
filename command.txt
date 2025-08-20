@@ -1,0 +1,9 @@
+pyuic5 -x main.ui -o main.py
+
+
+pyinstaller MainHandler.py --onefile --noconsole -w --add-data="C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\site-packages\uiautomator2\assets\u2.jar;uiautomator2/assets"
+
+pyinstaller MainHandler.py --onefile --console --add-data="C:\Users\ADMIN\AppData\Local\Programs\Python\Python312\Lib\site-packages\uiautomator2\assets\u2.jar;uiautomator2/assets"
+
+
+pyinstaller MainHandler.spec
